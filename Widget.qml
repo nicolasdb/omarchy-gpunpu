@@ -12,7 +12,7 @@ import "Model.js" as Model
 // NPU client list.
 BarWidget {
   id: root
-  moduleName: "nicolas.gpunpu"
+  moduleName: "github.nicolasdb.gpunpu"
 
   Commons.Translations {
     id: strings

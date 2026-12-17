@@ -38,13 +38,19 @@ Tested on a Framework Laptop 13 (Ryzen AI 7 350, Radeon 860M, "NPU Krackan 1").
 ## Settings
 
 ```bash
-omarchy bar set <plugin-id> sampleInterval 2000   # ms between readings (500–10000)
-omarchy bar set <plugin-id> sampleCount 16        # sparkline length (6–32)
-omarchy bar set <plugin-id> showNpu false         # hide the NPU indicator
+omarchy bar set github.nicolasdb.gpunpu sampleInterval 2000   # ms between readings (500–10000)
+omarchy bar set github.nicolasdb.gpunpu sampleCount 16        # sparkline length (6–32)
+omarchy bar set github.nicolasdb.gpunpu showNpu false         # hide the NPU indicator
 ```
 
 ## Tests
 
 ```bash
 node tests/model.test.js
+```
+
+## Install
+
+```bash
+omarchy plugin add https://github.com/nicolasdb/omarchy-gpunpu.git --enable
 ```

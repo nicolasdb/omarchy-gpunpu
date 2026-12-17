@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "id": "nicolas.gpunpu",
+  "id": "github.nicolasdb.gpunpu",
   "name": "GPU and NPU",
   "version": "1.0.0",
-  "author": "nicolas",
+  "author": "nicolasdb",
   "license": "MIT",
+  "homepage": "https://github.com/nicolasdb/omarchy-gpunpu",
   "description": "AMD integrated GPU load sparkline and NPU wake indicator, with clocks, temperatures, power, memory and NPU users in a popup. Reads sysfs only.",
   "kinds": [
     "bar-widget"
