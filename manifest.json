@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "nicolas.gpunpu",
+  "name": "GPU and NPU",
+  "version": "1.0.0",
+  "author": "nicolas",
+  "license": "MIT",
+  "description": "AMD integrated GPU load sparkline and NPU wake indicator, with clocks, temperatures, power, memory and NPU users in a popup. Reads sysfs only.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "GPU and NPU",
+    "description": "Integrated GPU load and NPU activity for AMD Ryzen AI machines.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "left",
+    "defaults": {
+      "sampleInterval": 1000,
+      "sampleCount": 12,
+      "showNpu": true
+    },
+    "schema": [
+      {
+        "key": "sampleInterval",
+        "type": "integer",
+        "label": "Polling interval (ms)",
+        "min": 500,
+        "max": 10000,
+        "step": 250,
+        "defaultValue": 1000
+      },
+      {
+        "key": "sampleCount",
+        "type": "integer",
+        "label": "Sparkline samples",
+        "min": 6,
+        "max": 32,
+        "step": 2,
+        "defaultValue": 12
+      },
+      {
+        "key": "showNpu",
+        "type": "boolean",
+        "label": "Show the NPU indicator",
+        "defaultValue": true
+      }
+    ]
+  }
+}
