@@ -1,5 +1,7 @@
 # GPU and NPU
 
+![The GPU and NPU popup on a Ryzen AI 7 350](preview.png)
+
 A small Omarchy bar widget for AMD Ryzen AI laptops: a load sparkline for the
 integrated GPU, and an NPU indicator that stays dim while the NPU sleeps and
 lights up (with its load) when something uses it.
