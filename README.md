@@ -56,3 +56,18 @@ node tests/model.test.js
 ```bash
 omarchy plugin add https://github.com/nicolasdb/omarchy-gpunpu.git --enable
 ```
+
+## Remove
+
+```bash
+omarchy plugin remove github.nicolasdb.gpunpu
+```
+
+This deletes the plugin folder and takes the widget off the bar. The plugin
+writes no files of its own, so there is nothing else to clean up.
+
+## Dependencies
+
+None beyond Omarchy itself: `bash`, `find` and `awk` (used by the two helper
+scripts) ship with every install, and the hardware data comes from the
+`amdgpu` and `amdxdna` kernel drivers.
